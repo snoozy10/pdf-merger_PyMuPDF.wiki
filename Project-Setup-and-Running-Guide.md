@@ -1,4 +1,4 @@
-There are two broad steps to running the project:
+There are two broad steps to running the project "pdf‐merger_PyMuPDF":
 1. Prerequisite Installation- install python, install git
 2. Run the Program- clone repository, navigate to project directory, install dependencies, run the project
 ## Prerequisites Installation
