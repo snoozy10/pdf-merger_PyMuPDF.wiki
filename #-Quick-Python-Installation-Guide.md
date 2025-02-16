@@ -1,6 +1,3 @@
-# Quick Python Installation Guide 
-*for Windows, Linux and macOS*
-
 ## Windows
 
 ### 1. Official Python Installer
