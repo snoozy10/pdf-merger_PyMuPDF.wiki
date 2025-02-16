@@ -42,28 +42,31 @@ cd your-repository
 ```
 
 3. Install dependencies:
+
 Windows:
 ```bash
 pip install -r requirements.txt
 ```
-
 Linux/macOS:
 ```bash
 pip3 install -r requirements.txt
 ```
 
 4. Run the project:
+
 Windows:
 ```bash
 python main.py
 ```
-
 Linux/macOS:
 ```bash
 python3 main.py
 ```
+***
+
 
 ## Troubleshooting
 - If you get "command not found" for pip/python, ensure Python is in your PATH
 - If you get permission errors on Linux/macOS, add `sudo` before pip commands
 - If git clone fails, ensure you have the correct repository URL
+***
