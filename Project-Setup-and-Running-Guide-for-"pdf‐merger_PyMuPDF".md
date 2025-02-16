@@ -1,5 +1,3 @@
-# Project Setup and Running Guide
-
 ## Prerequisites Installation
 
 ### Windows
