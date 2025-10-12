@@ -1,7 +1,7 @@
 There are two broad steps to running the project "pdf‐merger_PyMuPDF":
 1. Installing prerequisites- install python, install git
 2. Running the program- clone repository, navigate to project directory, install dependencies, run the project
-## Prerequisites Installation
+# Prerequisites Installation
 
 ### Windows
 1. Install Python:
@@ -29,7 +29,7 @@ sudo apt install python3 python3-pip git
 brew install python git
 ```
 
-## Running the Project
+# Running the Project
 
 1. Clone the repository:
 ```bash
@@ -65,7 +65,7 @@ python3 main.py
 ***
 
 
-## Troubleshooting
+# Troubleshooting
 - If you get "command not found" for pip/python, ensure Python is in your PATH
 - If you get permission errors on Linux/macOS, add `sudo` before pip commands
 - If git clone fails, ensure you have the correct repository URL
